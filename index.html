@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>jossCarpi | Carpintería Contemporánea, Arquitectura y Muebles a Medida</title>
+  <meta name="description" content="Taller de alta carpintería contemporánea, diseño de interiores y fabricación de muebles a medida. Cocinas de lujo, vestidores, paneles de TV y losas de parota con herrajes de cierre suave." />
+  <meta name="keywords" content="carpintería contemporánea, muebles a medida, cocinas integrales, vestidores walk in, panel tv madera, parota maciza, tzalam, carpintero cdmx, josscarpi" />
+  
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="jossCarpi | Carpintería Contemporánea y Muebles a Medida" />
+  <meta property="og:description" content="Diseño arquitectónico, acabados milimétricos y cotizador interactivo en tiempo real con envío directo a WhatsApp." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" />
+  
+  <!-- Google Fonts: Outfit (Titulares Arquitectónicos) + Plus Jakarta Sans (Cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet Principal -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       Top Announcement Bar
+       ========================================================================= -->
+  <div class="top-bar">
+    <div class="joss-container top-bar-inner">
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <span class="top-bar-badge">✨ Agenda 2026 Abierta</span>
+        <span>Visitas técnicas y renders 3D en CDMX y Área Metropolitana</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 1.25rem;">
+        <span style="display: flex; align-items: center; gap: 0.35rem;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Lun - Sáb: 8:30 AM - 7:00 PM
+        </span>
+        <a href="tel:+525540001234" style="color: var(--accent-gold); font-weight: 600; text-decoration: none;">Tel: (55) 4000-1234</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       Header & Sticky Navigation
+       ========================================================================= -->
+  <header id="mainHeader" class="header-sticky">
+    <div class="joss-container nav-wrapper">
+      <!-- Brand Logo -->
+      <a href="#inicio" class="brand-logo" aria-label="jossCarpi Inicio">
+        <div class="brand-icon">
+          <!-- Isotipo Ensambles de Madera Japonesa / Contemporánea -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 8l8-4 8 4-8 4-8-4z"/>
+            <path d="M4 14l8 4 8-4"/>
+            <path d="M4 10l8 4 8-4"/>
+          </svg>
+        </div>
+        <div class="brand-text-wrap">
+          <div class="brand-name">joss<span>Carpi</span></div>
+          <span class="brand-tag">Alta Carpintería & Diseño</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-menu">
+        <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+        <li><a href="#acabados" class="nav-link">Acabados</a></li>
+        <li><a href="#antes-despues" class="nav-link">Antes y Después</a></li>
+        <li><a href="#proceso" class="nav-link">Proceso</a></li>
+        <li><a href="#configurador" class="nav-link">Configurador</a></li>
+        <li><a href="#testimonios" class="nav-link">Reseñas</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <a href="#configurador" class="btn-primary" style="padding: 0.65rem 1.35rem; font-size: 0.875rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          Cotizar Mueble
+        </a>
+        <button id="mobileMenuBtn" class="mobile-toggle-btn" aria-label="Abrir Menú de Navegación">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Menú Móvil">
+    <div class="drawer-header">
+      <div class="brand-name" style="color:#FFFFFF;">joss<span style="color:var(--wood-oak);">Carpi</span></div>
+      <button id="drawerCloseBtn" class="drawer-close-btn" aria-label="Cerrar menú">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#catalogo" class="drawer-link">🪵 Catálogo de Trabajos</a></li>
+      <li><a href="#acabados" class="drawer-link">🎨 Acabados y Materiales</a></li>
+      <li><a href="#antes-despues" class="drawer-link">✨ Antes y Después</a></li>
+      <li><a href="#proceso" class="drawer-link">📐 Proceso en 4 Pasos</a></li>
+      <li><a href="#configurador" class="drawer-link">💡 Cotizador Interactivo</a></li>
+      <li><a href="#testimonios" class="drawer-link">⭐ Reseñas de Clientes</a></li>
+      <li><a href="#faq" class="drawer-link">❓ Preguntas Frecuentes</a></li>
+    </ul>
+    <div style="margin-top: auto; padding-top: 2rem; display: flex; flex-direction: column; gap: 1rem;">
+      <a href="#configurador" class="btn-primary" style="width: 100%;">Diseñar Proyecto</a>
+      <a href="https://wa.me/525540001234" target="_blank" rel="noreferrer" class="btn-whatsapp" style="width: 100%;">WhatsApp Directo</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- =========================================================================
+         Hero Section
+         ========================================================================= -->
+    <section id="inicio" class="hero-section">
+      <div class="joss-container hero-grid">
+        <!-- Columna Izquierda: Mensaje Central y Badges -->
+        <div>
+          <div class="hero-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Taller de Alta Carpintería & Arquitectura Interior
+          </div>
+          <h1 class="hero-title">
+            Transformamos madera noble en <span class="highlight">espacios arquitectónicos</span> a tu medida
+          </h1>
+          <p class="hero-subtitle">
+            Cortes milimétricos, acabados de autor y herrajes europeos con garantía total. Fabricamos cocinas de lujo, centros de TV, vestidores y mobiliario residencial personalizado.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#configurador" class="btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              Diseñar mi Proyecto
+            </a>
+            <a href="#catalogo" class="btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              Ver Trabajos
+            </a>
+          </div>
+
+          <!-- Badges de Confianza -->
+          <div class="hero-badges-row">
+            <div class="hero-badge-item">
+              <div class="badge-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <span class="badge-text">Fabricación 100% personalizada</span>
+            </div>
+            <div class="hero-badge-item">
+              <div class="badge-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </div>
+              <span class="badge-text">Herrajes de cierre suave</span>
+            </div>
+            <div class="hero-badge-item">
+              <div class="badge-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <span class="badge-text">Garantía de instalación</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Showcase Visual con Métricas Flotantes -->
+        <div>
+          <div class="hero-visual-card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" alt="Panel de TV arquitectónico en Tzalam por jossCarpi" class="hero-main-img" />
+            <div class="hero-floating-badge">
+              <div class="hero-floating-stat">
+                <span class="stat-number" data-target="480" data-suffix="+">480+</span>
+                <span class="stat-label">Proyectos Entregados</span>
+              </div>
+              <div style="width: 1px; height: 36px; background: rgba(255,255,255,0.15);"></div>
+              <div class="hero-floating-stat">
+                <span class="stat-number" data-target="12" data-suffix=" Años">12 Años</span>
+                <span class="stat-label">Maestría en Taller</span>
+              </div>
+              <div style="width: 1px; height: 36px; background: rgba(255,255,255,0.15);"></div>
+              <div class="hero-floating-stat">
+                <span class="stat-number" data-target="100" data-suffix="%">100%</span>
+                <span class="stat-label">Garantía Total</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Trust & Materials Highlights Banner
+         ========================================================================= -->
+    <div class="trust-banner">
+      <div class="joss-container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <div>
+              <div class="trust-item-title">Maderas Nobles Certificadas</div>
+              <div class="trust-item-desc">Parota, Tzalam, Encino y Nogal curados en horno</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <div>
+              <div class="trust-item-title">Herrajes Blum & Hettich</div>
+              <div class="trust-item-desc">Sistemas Soft-close y correderas de extracción total</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div>
+              <div class="trust-item-title">Renders 3D a Escala</div>
+              <div class="trust-item-desc">Visualiza y aprueba cada detalle antes de fabricar</div>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-item-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div class="trust-item-title">2 Años de Garantía</div>
+              <div class="trust-item-desc">Póliza por escrito en estabilidad y ensamble</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         Catálogo Interactivo por Estilos (Fotografía Real Estilo Pinterest)
+         ========================================================================= -->
+    <section id="catalogo" class="section-wrapper">
+      <div class="joss-container">
+        <div class="section-header">
+          <span class="section-tag">Galería de Obras</span>
+          <h2 class="section-title">Explora nuestro Catálogo por Estilos</h2>
+          <p class="section-desc">
+            Fotografías reales de carpintería fina y arquitectura interior. Presiona <strong>"Quiero algo como esto"</strong> en cualquier pieza para personalizarla en el cotizador.
+          </p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div id="catalogFilters" class="catalog-filter-bar"></div>
+
+        <!-- Catalog Cards Grid -->
+        <div id="catalogGrid" class="catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         NUEVO MÓDULO: Tipos de Acabados y Materiales
+         ========================================================================= -->
+    <section id="acabados" class="section-wrapper section-alt">
+      <div class="joss-container">
+        <div class="section-header">
+          <span class="section-tag">Calidad Táctil & Muestrario</span>
+          <h2 class="section-title">Tipos de Acabados y Materiales Nobles</h2>
+          <p class="section-desc">
+            Conoce de cerca las texturas, vetas y materiales que darán vida a tu proyecto. Muestrarios físicos disponibles durante tu visita técnica sin costo.
+          </p>
+        </div>
+
+        <!-- Finishes Filter Bar -->
+        <div id="finishesFilters" class="catalog-filter-bar"></div>
+
+        <!-- Finishes Cards Grid -->
+        <div id="finishesGrid" class="finishes-grid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Módulo "Antes y Después" (Visual Split Slider)
+         ========================================================================= -->
+    <section id="antes-despues" class="section-wrapper ba-section">
+      <div class="joss-container">
+        <div class="section-header">
+          <span class="section-tag on-dark">Transformación de Espacios</span>
+          <h2 class="section-title" style="color:#FFFFFF;">El Impacto de una Carpintería a Medida</h2>
+          <p class="section-desc on-dark">
+            Desliza el divisor central para comparar el espacio inicial vs. el mueble instalado con iluminación y acabados definitivos.
+          </p>
+        </div>
+
+        <!-- Presets Nav -->
+        <div id="baPresetsNav" class="ba-presets-nav"></div>
+
+        <!-- Interactive Slider Box -->
+        <div id="baSliderBox" class="ba-slider-box">
+          <!-- Layer After (Base) -->
+          <div class="ba-img-layer ba-img-after">
+            <img id="baAfterImg" src="" alt="Mueble terminado jossCarpi" />
+            <span id="baLabelAfter" class="ba-label ba-label-after">Mueble Terminado</span>
+          </div>
+
+          <!-- Layer Before (Clipped by width) -->
+          <div id="baBeforeLayer" class="ba-img-layer ba-img-before">
+            <img id="baBeforeImg" src="" alt="Espacio en obra" />
+            <span id="baLabelBefore" class="ba-label ba-label-before">Espacio Inicial</span>
+          </div>
+
+          <!-- Divider Line & Knob Handle -->
+          <div id="baDivider" class="ba-divider">
+            <div class="ba-handle-knob">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="8 16 4 12 8 8"></polyline>
+                <polyline points="16 8 20 12 16 16"></polyline>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info Card -->
+        <div class="ba-info-card">
+          <div>
+            <div id="baProjectTitle" class="ba-info-title">Cargando proyecto...</div>
+            <div id="baProjectMeta" class="ba-info-meta">Detalles de materiales y tiempo</div>
+          </div>
+          <a href="#configurador" class="btn-primary" style="padding: 0.55rem 1.25rem; font-size: 0.8125rem;">
+            Cotizar Proyecto Similar
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Proceso de Trabajo Transparente (4 Pasos)
+         ========================================================================= -->
+    <section id="proceso" class="section-wrapper">
+      <div class="joss-container">
+        <div class="section-header">
+          <span class="section-tag">Metodología de Calidad</span>
+          <h2 class="section-title">Un Proceso Claro, Puntual y sin Sorpresas</h2>
+          <p class="section-desc">
+            De la idea inicial hasta la instalación en tu hogar, cada paso está estructurado para brindarte tranquilidad y excelencia milimétrica.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <!-- Paso 1 -->
+          <div class="process-card">
+            <div class="process-step-num">01</div>
+            <span class="process-badge">Inmediato</span>
+            <div class="process-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3 class="process-title">Consulta y Cotización Online</h3>
+            <p class="process-desc">
+              Utiliza nuestro configurador o WhatsApp para enviarnos tus requerimientos. Te brindamos un presupuesto preliminar y asesoría de maderas en menos de 24 horas.
+            </p>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="process-card">
+            <div class="process-step-num">02</div>
+            <span class="process-badge">En tu domicilio</span>
+            <div class="process-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20M2 12l5-5M2 12l5 5M22 12l-5-5M22 12l-5 5"/></svg>
+            </div>
+            <h3 class="process-title">Visita Técnica y Medición Láser</h3>
+            <p class="process-desc">
+              Un maestro carpintero y diseñador visita tu espacio con muestrarios físicos de maderas, melaminas y medidor láser para validar desniveles y tuberías.
+            </p>
+          </div>
+
+          <!-- Paso 3 -->
+          <div class="process-card">
+            <div class="process-step-num">03</div>
+            <span class="process-badge">Visualiza a escala</span>
+            <div class="process-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3 class="process-title">Render 3D y Aprobación</h3>
+            <p class="process-desc">
+              Creamos el modelo 3D detallado con la distribución interior, acabados, jaladeras e iluminación LED para tu visto bueno previo a iniciar cortes.
+            </p>
+          </div>
+
+          <!-- Paso 4 -->
+          <div class="process-card">
+            <div class="process-step-num">04</div>
+            <span class="process-badge">Garantía total</span>
+            <div class="process-icon-box">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="process-title">Fabricación e Instalación Limpia</h3>
+            <p class="process-desc">
+              Fabricación en taller con maquinaria de precisión y montaje profesional en tu hogar protegiendo pisos, muros y dejando el área impecable.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Asistente Interactivo de Cotización (Multi-Step Form en 6 Pasos)
+         ========================================================================= -->
+    <section id="configurador" class="configurator-section">
+      <div class="joss-container">
+        <div class="section-header">
+          <span class="section-tag">Configurador en Línea</span>
+          <h2 class="section-title">Cotiza tu Proyecto a Medida en 6 Pasos</h2>
+          <p class="section-desc">
+            Personaliza tipo de mueble, estilo, medidas y herrajes. Al finalizar, generarás una solicitud formal estructurada lista para enviar directo a WhatsApp.
+          </p>
+        </div>
+
+        <div class="configurator-card">
+          <!-- Configurator Header & Progress -->
+          <div class="cfg-header">
+            <div class="cfg-header-top">
+              <span id="cfgStepCounter" class="cfg-step-count">Paso 1 de 6</span>
+              <span style="font-size: 0.75rem; color: var(--text-light); display: flex; align-items: center; gap: 0.35rem;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Cotización sin compromiso
+              </span>
+            </div>
+            <div class="cfg-progress-track">
+              <div id="cfgProgressBar" class="cfg-progress-bar"></div>
+            </div>
+
+            <!-- Steps Quick Indicators (6 Nodos) -->
+            <div class="cfg-steps-indicators">
+              <div class="cfg-indicator-node active" data-step="1">
+                <div class="cfg-node-circle">1</div>
+                <span class="cfg-node-label">Proyecto</span>
+              </div>
+              <div class="cfg-indicator-node" data-step="2">
+                <div class="cfg-node-circle">2</div>
+                <span class="cfg-node-label">Estilo</span>
+              </div>
+              <div class="cfg-indicator-node" data-step="3">
+                <div class="cfg-node-circle">3</div>
+                <span class="cfg-node-label">Medidas</span>
+              </div>
+              <div class="cfg-indicator-node" data-step="4">
+                <div class="cfg-node-circle">4</div>
+                <span class="cfg-node-label">Materiales</span>
+              </div>
+              <div class="cfg-indicator-node" data-step="5">
+                <div class="cfg-node-circle">5</div>
+                <span class="cfg-node-label">Ideas</span>
+              </div>
+              <div class="cfg-indicator-node" data-step="6">
+                <div class="cfg-node-circle">6</div>
+                <span class="cfg-node-label">Contacto</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Configurator Form Body -->
+          <div class="cfg-body">
+            
+            <!-- PASO 1: Tipo de Proyecto -->
+            <div id="step-1" class="cfg-step-panel active">
+              <h3 class="cfg-step-title">¿Qué tipo de proyecto deseas realizar?</h3>
+              <p class="cfg-step-subtitle">Selecciona la categoría principal de carpintería o mueble a fabricar.</p>
+              
+              <div class="options-grid-cards">
+                <div class="opt-card" data-value="tv">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
+                  </div>
+                  <div class="opt-card-title">Mueble TV / Panel</div>
+                  <div class="opt-card-desc">Centros multimedia, muros alistonados con luz LED</div>
+                </div>
+
+                <div class="opt-card" data-value="cocina">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+                  </div>
+                  <div class="opt-card-title">Cocina Integral</div>
+                  <div class="opt-card-desc">Alacenas, islas con cuarzo y módulos de autor</div>
+                </div>
+
+                <div class="opt-card" data-value="closet">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/><path d="M8 12h.01"/><path d="M16 12h.01"/></svg>
+                  </div>
+                  <div class="opt-card-title">Clóset / Walk-in</div>
+                  <div class="opt-card-desc">Vestidores boutique, zapateras e iluminación LED</div>
+                </div>
+
+                <div class="opt-card" data-value="comedor">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  </div>
+                  <div class="opt-card-title">Comedor / Parota</div>
+                  <div class="opt-card-desc">Mesas en losa maciza con cantos vivos (Live edge)</div>
+                </div>
+
+                <div class="opt-card" data-value="bano">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M10 12V4a2 2 0 0 1 2-2 2 2 0 0 1 2 2v8"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+                  </div>
+                  <div class="opt-card-title">Mueble de Baño</div>
+                  <div class="opt-card-desc">Vanitorios suspendidos antihumedad grado marino</div>
+                </div>
+
+                <div class="opt-card" data-value="puertas">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V3h14v18"/><circle cx="15" cy="12" r="1"/></svg>
+                  </div>
+                  <div class="opt-card-title">Puertas / Escaleras</div>
+                  <div class="opt-card-desc">Pivotantes monumentales y huellas voladas</div>
+                </div>
+
+                <div class="opt-card" data-value="comercial">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  </div>
+                  <div class="opt-card-title">Comercial / Negocio</div>
+                  <div class="opt-card-desc">Recepciones, cafeterías, barras y retail en madera</div>
+                </div>
+
+                <div class="opt-card" data-value="otro">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </div>
+                  <div class="opt-card-title">Otro Proyecto</div>
+                  <div class="opt-card-desc">Maderoterapia, piezas especiales a diseño libre</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PASO 2: Estilo y Tendencia -->
+            <div id="step-2" class="cfg-step-panel">
+              <h3 class="cfg-step-title">¿Cuál es el estilo y tendencia estética que buscas?</h3>
+              <p class="cfg-step-subtitle">Definirá las líneas, los tipos de frentes y los detalles de carpintería.</p>
+              
+              <div class="options-grid-cards">
+                <div class="opt-card" data-value="moderno">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></svg>
+                  </div>
+                  <div class="opt-card-title">Moderno Minimalista</div>
+                  <div class="opt-card-desc">Líneas limpias, sin tiradores, paneles lisos y luz indirecta</div>
+                </div>
+
+                <div class="opt-card" data-value="clasico">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/></svg>
+                  </div>
+                  <div class="opt-card-title">Clásico Contemporáneo</div>
+                  <div class="opt-card-desc">Molduras sutiles (Shaker), acabados cálidos y proporciones nobles</div>
+                </div>
+
+                <div class="opt-card" data-value="industrial">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                  </div>
+                  <div class="opt-card-title">Industrial / Loft</div>
+                  <div class="opt-card-desc">Madera maciza combinada con perfiles metálicos en negro mate</div>
+                </div>
+
+                <div class="opt-card" data-value="nordico">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-7l-4-4"/><path d="M12 15l4-4"/><path d="M12 2v13"/></svg>
+                  </div>
+                  <div class="opt-card-title">Escandinavo / Nórdico</div>
+                  <div class="opt-card-desc">Maderas claras (Encino, Fresno), tonos neutros y calidez natural</div>
+                </div>
+
+                <div class="opt-card" data-value="sugerencia">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                  </div>
+                  <div class="opt-card-title">Requiero Sugerencia</div>
+                  <div class="opt-card-desc">Deseo que el equipo de jossCarpi me proponga la mejor opción</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- PASO 3: Medidas y Espacio -->
+            <div id="step-3" class="cfg-step-panel">
+              <h3 class="cfg-step-title">¿Cuáles son las dimensiones estimadas del espacio?</h3>
+              <p class="cfg-step-subtitle">Introduce las medidas aproximadas en centímetros o activa la solicitud de visita técnica.</p>
+              
+              <div id="dimensionsInputsWrap" class="dimensions-grid">
+                <div class="input-group">
+                  <label class="input-label" for="dimHeight">Alto (cm)</label>
+                  <div class="input-with-unit">
+                    <input type="number" id="dimHeight" class="input-field" placeholder="ej. 240" min="10" max="1000" />
+                    <span class="input-unit">cm</span>
+                  </div>
+                </div>
+
+                <div class="input-group">
+                  <label class="input-label" for="dimWidth">Ancho (cm)</label>
+                  <div class="input-with-unit">
+                    <input type="number" id="dimWidth" class="input-field" placeholder="ej. 320" min="10" max="2000" />
+                    <span class="input-unit">cm</span>
+                  </div>
+                </div>
+
+                <div class="input-group">
+                  <label class="input-label" for="dimDepth">Profundidad (cm)</label>
+                  <div class="input-with-unit">
+                    <input type="number" id="dimDepth" class="input-field" placeholder="ej. 45" min="10" max="500" />
+                    <span class="input-unit">cm</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Toggle Card: Requiere Visita Técnica -->
+              <div id="toggleNeedsVisit" class="toggle-card">
+                <div class="toggle-info">
+                  <div class="toggle-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div>
+                    <div class="toggle-title">No cuento con medidas exactas / Requiero visita técnica</div>
+                    <div class="toggle-subtitle">Un asesor de jossCarpi acudirá a tu domicilio a levantar medidas con láser y catálogo físico sin costo.</div>
+                  </div>
+                </div>
+                <div>
+                  <input type="checkbox" id="chkNeedsVisit" style="width: 22px; height: 22px; accent-color: var(--wood-oak); pointer-events: none;" />
+                </div>
+              </div>
+            </div>
+
+            <!-- PASO 4: Materiales, Acabados y Herrajes -->
+            <div id="step-4" class="cfg-step-panel">
+              <h3 class="cfg-step-title">Materiales, Acabados y Herrajes</h3>
+              <p class="cfg-step-subtitle">Selecciona el material de estructura y los extras de alta gama que te gustaría incluir.</p>
+              
+              <div class="materials-section-title">1. Material Base Sugerido:</div>
+              <div class="materials-grid">
+                <div class="opt-card material-card selected" data-value="Melamina de alto tráfico (texturizada/mate)">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-title">Melamina Alto Tráfico</div>
+                  <div class="opt-card-desc">Antirrayas, texturas madera sincronizada o unicolores mate</div>
+                </div>
+
+                <div class="opt-card material-card" data-value="Madera Maciza (Parota, Tzalam, Encino, Nogal)">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-title">Madera Maciza / Enchapado</div>
+                  <div class="opt-card-desc">Parota, Tzalam, Nogal o Encino con veta noble curada</div>
+                </div>
+
+                <div class="opt-card material-card" data-value="MDF Laqueado automotriz de alta resistencia">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-title">MDF Laqueado Automotriz</div>
+                  <div class="opt-card-desc">Acabado sedoso mate soft-touch sin cantos visibles</div>
+                </div>
+
+                <div class="opt-card material-card" data-value="Por definir según asesoría y presupuesto">
+                  <div class="opt-check-badge">✓</div>
+                  <div class="opt-card-title">Por Definir</div>
+                  <div class="opt-card-desc">Requiero recomendación técnica según mi presupuesto y uso</div>
+                </div>
+              </div>
+
+              <div class="materials-section-title">2. Herrajes Especiales & Extras:</div>
+              <div class="hardware-checklist">
+                <div class="custom-checkbox-card" data-value="Cierre suave (Soft-close) en puertas y cajones">
+                  <div class="checkbox-box">✓</div>
+                  <span class="checkbox-label">Cierre suave (Soft-close) en puertas y cajoneras</span>
+                </div>
+
+                <div class="custom-checkbox-card" data-value="Jaladeras ocultas tipo perfil Gola o Push-to-open">
+                  <div class="checkbox-box">✓</div>
+                  <span class="checkbox-label">Jaladeras ocultas tipo perfil Gola / Push-to-open</span>
+                </div>
+
+                <div class="custom-checkbox-card" data-value="Tiras de Iluminación LED cálida/neutra integrada">
+                  <div class="checkbox-box">✓</div>
+                  <span class="checkbox-label">Tiras de Iluminación LED integrada en perfiles</span>
+                </div>
+
+                <div class="custom-checkbox-card" data-value="Correderas ocultas bajo cajón de extracción total">
+                  <div class="checkbox-box">✓</div>
+                  <span class="checkbox-label">Correderas ocultas de extracción total tipo tándem</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- PASO 5: Inspiración y Referencias Visuales -->
+            <div id="step-5" class="cfg-step-panel">
+              <h3 class="cfg-step-title">Inspiración y Referencias Visuales</h3>
+              <p class="cfg-step-subtitle">¿Tienes un boceto, un tablero de Pinterest o una foto que te inspire?</p>
+              
+              <div class="input-group" style="margin-bottom: 1.5rem;">
+                <label class="input-label" for="cfgReferenceLink">Enlace de referencia (Opcional)</label>
+                <input type="url" id="cfgReferenceLink" class="input-field" placeholder="https://pinterest.com/... o https://drive.google.com/..." />
+              </div>
+
+              <div style="background: rgba(180, 132, 85, 0.08); border: 1.5px dashed var(--wood-oak); border-radius: var(--radius-md); padding: 1.5rem; display: flex; align-items: flex-start; gap: 1rem;">
+                <div style="color: var(--wood-walnut); font-size: 1.5rem; line-height: 1;">💡</div>
+                <div style="font-size: 0.9375rem; color: var(--text-main); line-height: 1.5;">
+                  <strong>Envío directo por WhatsApp:</strong><br />
+                  Podrás adjuntar tus fotos de la habitación, bocetos a mano alzada o planos arquitectónicos en formato PDF o imagen directamente en el chat de WhatsApp al enviar este formulario.
+                </div>
+              </div>
+            </div>
+
+            <!-- PASO 6: Datos de Contacto y Resumen Final -->
+            <div id="step-6" class="cfg-step-panel">
+              <h3 class="cfg-step-title">Resumen de tu Proyecto y Datos de Contacto</h3>
+              <p class="cfg-step-subtitle">Revisa los detalles y completa tus datos para generar tu cotización formal directa a WhatsApp.</p>
+              
+              <div class="summary-and-form-grid">
+                <!-- Formulario de Contacto -->
+                <div class="contact-fields-wrap">
+                  <div class="input-group">
+                    <label class="input-label" for="cfgClientName">Tu Nombre Completo *</label>
+                    <input type="text" id="cfgClientName" class="input-field" placeholder="ej. Arq. Sofía Morales" required />
+                  </div>
+
+                  <div class="input-group">
+                    <label class="input-label" for="cfgClientPhone">Teléfono / WhatsApp *</label>
+                    <input type="tel" id="cfgClientPhone" class="input-field" placeholder="ej. 55 1234 5678" required />
+                  </div>
+
+                  <div class="input-group">
+                    <label class="input-label" for="cfgClientLocation">Municipio / Ciudad / Zona de entrega *</label>
+                    <input type="text" id="cfgClientLocation" class="input-field" placeholder="ej. Naucalpan, Huixquilucan, CDMX..." required />
+                  </div>
+
+                  <div class="input-group">
+                    <label class="input-label" for="cfgClientBudget">Presupuesto aproximado pensado (Opcional)</label>
+                    <input type="text" id="cfgClientBudget" class="input-field" placeholder="ej. $25,000 - $40,000 MXN o Por definir" />
+                  </div>
+
+                  <div class="input-group">
+                    <label class="input-label" for="cfgClientNotes">Comentarios adicionales o especificaciones</label>
+                    <input type="text" id="cfgClientNotes" class="input-field" placeholder="ej. Preferencia por tono nogal oscuro..." />
+                  </div>
+                </div>
+
+                <!-- Live Visual Summary Card -->
+                <div class="live-summary-card">
+                  <div class="summary-header">
+                    <span class="summary-title">Resumen del Mueble</span>
+                    <span style="font-size: 0.75rem; color: var(--wood-oak-light); font-weight: 600;">jossCarpi Custom</span>
+                  </div>
+
+                  <div class="summary-item-row">
+                    <span class="summary-label">Proyecto:</span>
+                    <span id="sumProject" class="summary-val">Por definir</span>
+                  </div>
+
+                  <div class="summary-item-row">
+                    <span class="summary-label">Estilo:</span>
+                    <span id="sumStyle" class="summary-val">Por definir</span>
+                  </div>
+
+                  <div class="summary-item-row">
+                    <span class="summary-label">Medidas:</span>
+                    <span id="sumDimensions" class="summary-val">Por definir</span>
+                  </div>
+
+                  <div class="summary-item-row">
+                    <span class="summary-label">Material base:</span>
+                    <span id="sumMaterial" class="summary-val">Melamina de alto tráfico</span>
+                  </div>
+
+                  <div class="summary-item-row">
+                    <span class="summary-label">Herrajes / Extras:</span>
+                    <span id="sumHardware" class="summary-val">Estándar de calidad</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Configurator Navigation Footer -->
+          <div class="cfg-footer">
+            <button id="btnCfgPrev" class="btn-cfg-nav btn-cfg-prev">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+              Anterior
+            </button>
+
+            <div>
+              <button id="btnCfgNext" class="btn-cfg-nav btn-cfg-next">
+                Siguiente Paso
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+
+              <button id="btnSubmitQuote" class="btn-whatsapp" style="display: none;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.072-2.029-.481-1.636-.677-2.709-2.344-2.791-2.455-.082-.111-.664-.882-.664-1.682 0-.8.419-1.194.568-1.357.149-.163.325-.203.433-.203.11 0 .217.002.312.007.101.005.236-.038.369.28.144.346.491 1.198.533 1.285.043.088.072.19.014.304-.058.115-.087.187-.174.289-.087.102-.183.228-.261.306-.088.087-.18.182-.077.359.103.177.458.756.983 1.224.676.602 1.246.788 1.423.876.177.088.28.074.385-.047.105-.12.448-.521.568-.7.12-.178.24-.149.405-.088.165.06 1.047.494 1.227.584.18.09.3.135.345.212.045.078.045.451-.099.856z"/></svg>
+                Enviar Cotización a WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Testimonios & Reseñas de Clientes
+         ========================================================================= -->
+    <section id="testimonios" class="section-wrapper section-alt">
+      <div class="joss-container">
+        <div class="section-header">
+          <span class="section-tag">Opiniones Verificadas</span>
+          <h2 class="section-title">Lo que dicen quienes ya disfrutan su mueble</h2>
+          <p class="section-desc">
+            Arquitectos, diseñadores de interiores y familias que confiaron en la manufactura y precisión de jossCarpi.
+          </p>
+        </div>
+
+        <div id="testimonialsGrid" class="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Preguntas Frecuentes (FAQ Accordion)
+         ========================================================================= -->
+    <section id="faq" class="section-wrapper">
+      <div class="joss-container">
+        <div class="section-header">
+          <span class="section-tag">Resolviendo tus dudas</span>
+          <h2 class="section-title">Preguntas Frecuentes</h2>
+          <p class="section-desc">
+            Todo lo que necesitas saber sobre visitas técnicas, tiempos, garantías y condiciones de pago.
+          </p>
+        </div>
+
+        <div id="faqList" class="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         Showroom & Contact Callout
+         ========================================================================= -->
+    <section class="section-wrapper section-dark">
+      <div class="joss-container" style="display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center;">
+        <div>
+          <span class="section-tag on-dark">Atención Personalizada</span>
+          <h2 class="section-title" style="color: #FFFFFF;">¿Tienes un diseño o requerimiento especial?</h2>
+          <p class="section-desc on-dark" style="margin-bottom: 2rem;">
+            Estamos listos para transformar tu plano o idea en una pieza de alta ebanistería. Visítanos en nuestro taller o agenda una videollamada con un maestro carpintero.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+            <a href="https://wa.me/525540001234" target="_blank" rel="noreferrer" class="btn-whatsapp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.072-2.029-.481-1.636-.677-2.709-2.344-2.791-2.455-.082-.111-.664-.882-.664-1.682 0-.8.419-1.194.568-1.357.149-.163.325-.203.433-.203.11 0 .217.002.312.007.101.005.236-.038.369.28.144.346.491 1.198.533 1.285.043.088.072.19.014.304-.058.115-.087.187-.174.289-.087.102-.183.228-.261.306-.088.087-.18.182-.077.359.103.177.458.756.983 1.224.676.602 1.246.788 1.423.876.177.088.28.074.385-.047.105-.12.448-.521.568-.7.12-.178.24-.149.405-.088.165.06 1.047.494 1.227.584.18.09.3.135.345.212.045.078.045.451-.099.856z"/></svg>
+              Chat en Vivo con Diseñador
+            </a>
+            <a href="#configurador" class="btn-outline" style="border-color: rgba(255,255,255,0.25); color: #FFFFFF;">
+              Iniciar Cotizador
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       Footer Principal
+       ========================================================================= -->
+  <footer class="main-footer">
+    <div class="joss-container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div>
+          <div class="brand-logo" style="margin-bottom: 0.5rem;">
+            <div class="brand-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M4 8l8-4 8 4-8 4-8-4z"/>
+                <path d="M4 14l8 4 8-4"/>
+                <path d="M4 10l8 4 8-4"/>
+              </svg>
+            </div>
+            <div class="brand-text-wrap">
+              <div class="brand-name" style="color:#FFFFFF;">joss<span style="color:var(--wood-oak);">Carpi</span></div>
+            </div>
+          </div>
+          <p class="footer-brand-desc">
+            Carpintería contemporánea, arquitectura y diseño a tu medida. Maderas nobles, acabados de autor y soluciones integrales para tu hogar o empresa.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com/josscarpi" target="_blank" rel="noreferrer" class="social-btn" aria-label="Instagram de jossCarpi">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://pinterest.com/josscarpi" target="_blank" rel="noreferrer" class="social-btn" aria-label="Pinterest de jossCarpi">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.332 1.365-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.546.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://facebook.com/josscarpi" target="_blank" rel="noreferrer" class="social-btn" aria-label="Facebook de jossCarpi">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Enlaces Rápidos -->
+        <div>
+          <h4 class="footer-col-title">Explorar</h4>
+          <ul class="footer-links-list">
+            <li><a href="#catalogo" class="footer-link">Catálogo de Obras</a></li>
+            <li><a href="#acabados" class="footer-link">Tipos de Acabados</a></li>
+            <li><a href="#antes-despues" class="footer-link">Antes & Después</a></li>
+            <li><a href="#proceso" class="footer-link">Proceso en 4 Pasos</a></li>
+            <li><a href="#configurador" class="footer-link">Cotizador Online</a></li>
+            <li><a href="#faq" class="footer-link">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Especialidades -->
+        <div>
+          <h4 class="footer-col-title">Especialidades</h4>
+          <ul class="footer-links-list">
+            <li><a href="#configurador" class="footer-link">Centros de TV Flotantes</a></li>
+            <li><a href="#configurador" class="footer-link">Cocinas Integrales</a></li>
+            <li><a href="#configurador" class="footer-link">Vestidores Walk-in</a></li>
+            <li><a href="#configurador" class="footer-link">Mesas de Parota Maciza</a></li>
+            <li><a href="#configurador" class="footer-link">Puertas y Escaleras</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Garantías y Ubicación -->
+        <div>
+          <h4 class="footer-col-title">Garantía & Cobertura</h4>
+          <p style="font-size: 0.875rem; color: var(--text-light); line-height: 1.6; margin-bottom: 1rem;">
+            Atendemos proyectos residenciales y corporativos en Ciudad de México, Estado de México y envíos foráneos con embalaje especial.
+          </p>
+          <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(180, 132, 85, 0.15); color: var(--wood-oak-light); padding: 0.4rem 0.85rem; border-radius: var(--radius-sm); font-size: 0.75rem; font-weight: 700;">
+            🛡 2 Años de Garantía Escrita
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom">
+        <div>
+          © 2026 jossCarpi. Todos los derechos reservados. Carpintería contemporánea, arquitectura y diseño a tu medida.
+        </div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#faq" style="color: var(--text-light);">Aviso de Privacidad</a>
+          <a href="#faq" style="color: var(--text-light);">Términos del Servicio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       Floating WhatsApp CTA Button
+       ========================================================================= -->
+  <div id="floatingWaBtn" class="floating-wa-btn" role="button" aria-label="Contactar por WhatsApp">
+    <div class="wa-badge-dot"></div>
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.072-2.029-.481-1.636-.677-2.709-2.344-2.791-2.455-.082-.111-.664-.882-.664-1.682 0-.8.419-1.194.568-1.357.149-.163.325-.203.433-.203.11 0 .217.002.312.007.101.005.236-.038.369.28.144.346.491 1.198.533 1.285.043.088.072.19.014.304-.058.115-.087.187-.174.289-.087.102-.183.228-.261.306-.088.087-.18.182-.077.359.103.177.458.756.983 1.224.676.602 1.246.788 1.423.876.177.088.28.074.385-.047.105-.12.448-.521.568-.7.12-.178.24-.149.405-.088.165.06 1.047.494 1.227.584.18.09.3.135.345.212.045.078.045.451-.099.856z"/>
+    </svg>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="jossToast" class="joss-toast"></div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/configurator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
